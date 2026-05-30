@@ -17,7 +17,6 @@
 - SQL
 - Machine Learning
 - Data Analytics
-- Power BI
 - Git & GitHub
 - Data Structures and Algorithms
 
